@@ -1,0 +1,32 @@
+\documentclass[border=6pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\definecolor{oiBlue}{HTML}{0072B2}
+\definecolor{oiGreen}{HTML}{009E73}
+\definecolor{oiSlate}{HTML}{334155}
+\begin{document}
+\begin{tikzpicture}[x=1.25cm, y=1.35cm, >=Latex, font=\normalsize]
+\draw[-{Latex[length=2.3mm]}, line width=0.95pt, color=oiSlate] (0,0) -- (6.6,0) node[right=2pt] {Step $t$};
+\draw[-{Latex[length=2.3mm]}, line width=0.95pt, color=oiSlate] (0,0) -- (0,2.25) node[above=2pt] {$D_{\mathrm{tr}}$};
+
+\draw[dashed, color=oiSlate!55, line width=0.8pt] (0,1.65) -- (6.0,1.65);
+\draw[dashed, color=oiSlate!55, line width=0.8pt] (0,0.825) -- (5.7,0.825);
+
+\draw[line width=1.6pt, color=oiGreen] (0,1.65) -- (2.85,0) -- (5.7,0.825);
+\filldraw[oiBlue] (0,1.65) circle (2.2pt);
+\filldraw[oiBlue] (2.85,0) circle (2.2pt);
+\filldraw[oiBlue] (5.7,0.825) circle (2.2pt);
+
+\foreach \x/\s in {0/0, 2.85/1, 5.7/2} {
+  \draw[line width=0.8pt] (\x, 0) -- (\x, -0.09) node[below=2pt] {\s};
+}
+\node[anchor=east] at (-0.12, 1.65) {$D_0$};
+\node[anchor=east] at (-0.12, 0.825) {$D_0/2$};
+
+\node[draw=oiGreen!70!black, fill=oiGreen!6, rounded corners=2pt, line width=0.75pt, inner sep=4pt, anchor=west, align=left, font=\small]
+at (3.35, 1.25) {$\Lambda_1 = \mathcal{N}$ (full depolarization)\\$\Lambda_2 = \tfrac{1}{2}\mathcal{N} + \tfrac{1}{2}\mathrm{id}$ (revival)};
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,25 @@
+{
+  "title": "Parameter-Amortized Completely Positive Memory Maps for Non-Markovian Open Quantum Dynamics: Reproducibility Code, Benchmark Data, and Vector Figures (v1.0.0)",
+  "description": "Reproducibility data CSVs and publication-grade V2 vector figures for parameter-amortized CPTP memory-map dynamics.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "version": "1.0.0",
+  "keywords": [
+    "quantum-channels",
+    "non-markovian",
+    "cptp",
+    "reproducibility",
+    "sn-jnl"
+  ],
+  "creators": [
+    {
+      "name": "Nguyen, Minh Tuan",
+      "affiliation": "Posts and Telecommunications Institute of Technology (PTIT)"
+    },
+    {
+      "name": "Bui, Phi Hung",
+      "affiliation": "Posts and Telecommunications Institute of Technology (PTIT)"
+    }
+  ]
+}

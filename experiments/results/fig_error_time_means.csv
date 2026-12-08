@@ -1,0 +1,403 @@
+method,t_delta,mean
+"Semi-Markov (W8,dM1)",0.0,-0.0
+"Semi-Markov (W8,dM1)",0.1,0.004221
+"Semi-Markov (W8,dM1)",0.2,0.006888
+"Semi-Markov (W8,dM1)",0.3,0.00697
+"Semi-Markov (W8,dM1)",0.4,0.0073
+"Semi-Markov (W8,dM1)",0.5,0.007479
+"Semi-Markov (W8,dM1)",0.6,0.008238
+"Semi-Markov (W8,dM1)",0.7,0.008725
+"Semi-Markov (W8,dM1)",0.8,0.008918
+"Semi-Markov (W8,dM1)",0.9,0.008525
+"Semi-Markov (W8,dM1)",1.0,0.008837
+"Semi-Markov (W8,dM1)",1.1,0.009487
+"Semi-Markov (W8,dM1)",1.2,0.010036
+"Semi-Markov (W8,dM1)",1.3,0.01037
+"Semi-Markov (W8,dM1)",1.4,0.010406
+"Semi-Markov (W8,dM1)",1.5,0.010295
+"Semi-Markov (W8,dM1)",1.6,0.009869
+"Semi-Markov (W8,dM1)",1.7,0.009509
+"Semi-Markov (W8,dM1)",1.8,0.009111
+"Semi-Markov (W8,dM1)",1.9,0.008752
+"Semi-Markov (W8,dM1)",2.0,0.008442
+"Semi-Markov (W8,dM1)",2.1,0.008222
+"Semi-Markov (W8,dM1)",2.2,0.008086
+"Semi-Markov (W8,dM1)",2.4,0.0079
+"Semi-Markov (W8,dM1)",2.5,0.007749
+"Semi-Markov (W8,dM1)",2.6,0.007541
+"Semi-Markov (W8,dM1)",3.1,0.00635
+"Semi-Markov (W8,dM1)",3.2,0.006129
+"Semi-Markov (W8,dM1)",3.3,0.005941
+"Semi-Markov (W8,dM1)",3.4,0.005787
+"Semi-Markov (W8,dM1)",3.5,0.005657
+"Semi-Markov (W8,dM1)",3.8,0.005302
+"Semi-Markov (W8,dM1)",4.0,0.005025
+"Semi-Markov (W8,dM1)",4.2,0.00475
+"Semi-Markov (W8,dM1)",4.3,0.004637
+"Semi-Markov (W8,dM1)",4.4,0.004549
+"Semi-Markov (W8,dM1)",4.5,0.004489
+"Semi-Markov (W8,dM1)",4.6,0.004457
+"Semi-Markov (W8,dM1)",4.9,0.004395
+"Semi-Markov (W8,dM1)",5.0,0.004352
+"Semi-Markov (W8,dM1)",5.2,0.004224
+"Semi-Markov (W8,dM1)",5.5,0.004006
+"Semi-Markov (W8,dM1)",5.7,0.003883
+"Semi-Markov (W8,dM1)",5.8,0.003837
+"Semi-Markov (W8,dM1)",5.9,0.003806
+"Semi-Markov (W8,dM1)",6.0,0.003796
+"Semi-Markov (W8,dM1)",6.1,0.003809
+"Semi-Markov (W8,dM1)",6.3,0.003877
+"Semi-Markov (W8,dM1)",6.5,0.003971
+"Semi-Markov (W8,dM1)",6.7,0.004074
+"Semi-Markov (W8,dM1)",6.8,0.004115
+"Semi-Markov (W8,dM1)",6.9,0.004143
+"Semi-Markov (W8,dM1)",7.0,0.004155
+"Semi-Markov (W8,dM1)",7.1,0.00415
+"Semi-Markov (W8,dM1)",7.3,0.004104
+"Semi-Markov (W8,dM1)",7.5,0.004051
+"Semi-Markov (W8,dM1)",7.6,0.004038
+"Semi-Markov (W8,dM1)",7.7,0.004041
+"Semi-Markov (W8,dM1)",7.8,0.004062
+"Semi-Markov (W8,dM1)",8.0,0.00414
+"Semi-Markov (W8,dM1)",8.2,0.004219
+"Semi-Markov (W8,dM1)",8.3,0.004245
+"Semi-Markov (W8,dM1)",8.4,0.004258
+"Semi-Markov (W8,dM1)",8.6,0.004251
+"Semi-Markov (W8,dM1)",8.9,0.004223
+"Semi-Markov (W8,dM1)",9.0,0.004229
+"Semi-Markov (W8,dM1)",9.1,0.004248
+"Semi-Markov (W8,dM1)",9.3,0.004319
+"Semi-Markov (W8,dM1)",9.9,0.004591
+"Semi-Markov (W8,dM1)",10.3,0.004741
+"Semi-Markov (W8,dM1)",10.5,0.0048
+"Semi-Markov (W8,dM1)",10.7,0.004834
+"Semi-Markov (W8,dM1)",10.9,0.004842
+"Semi-Markov (W8,dM1)",11.3,0.004821
+"Semi-Markov (W8,dM1)",11.5,0.004817
+"Semi-Markov (W8,dM1)",11.7,0.004828
+"Semi-Markov (W8,dM1)",11.9,0.00486
+"Semi-Markov (W8,dM1)",12.1,0.004917
+"Semi-Markov (W8,dM1)",12.4,0.005039
+"Semi-Markov (W8,dM1)",12.6,0.005118
+"Semi-Markov (W8,dM1)",12.8,0.005175
+"Semi-Markov (W8,dM1)",13.0,0.005206
+"Semi-Markov (W8,dM1)",13.3,0.005223
+"Semi-Markov (W8,dM1)",13.8,0.00525
+"Semi-Markov (W8,dM1)",14.4,0.005313
+"Semi-Markov (W8,dM1)",14.8,0.005377
+"Semi-Markov (W8,dM1)",15.2,0.005442
+"Semi-Markov (W8,dM1)",15.5,0.005469
+"Semi-Markov (W8,dM1)",16.2,0.005511
+"Semi-Markov (W8,dM1)",16.6,0.005576
+"Semi-Markov (W8,dM1)",17.1,0.005659
+"Semi-Markov (W8,dM1)",17.4,0.005683
+"Semi-Markov (W8,dM1)",17.9,0.005688
+"Semi-Markov (W8,dM1)",18.3,0.005699
+"Semi-Markov (W8,dM1)",18.6,0.005728
+"Semi-Markov (W8,dM1)",19.1,0.005801
+"Semi-Markov (W8,dM1)",19.5,0.005856
+"Semi-Markov (W8,dM1)",19.8,0.005874
+"Semi-Markov (W8,dM1)",20.0,0.005878
+"Free-linear (W8,dM2)",0.0,-0.0
+"Free-linear (W8,dM2)",0.1,0.003417
+"Free-linear (W8,dM2)",0.2,0.003149
+"Free-linear (W8,dM2)",0.3,0.003883
+"Free-linear (W8,dM2)",0.4,0.004244
+"Free-linear (W8,dM2)",0.5,0.004243
+"Free-linear (W8,dM2)",0.6,0.004407
+"Free-linear (W8,dM2)",0.7,0.004427
+"Free-linear (W8,dM2)",0.8,0.005322
+"Free-linear (W8,dM2)",0.9,0.005191
+"Free-linear (W8,dM2)",1.0,0.004876
+"Free-linear (W8,dM2)",1.1,0.004823
+"Free-linear (W8,dM2)",1.3,0.004766
+"Free-linear (W8,dM2)",1.4,0.004692
+"Free-linear (W8,dM2)",1.5,0.004686
+"Free-linear (W8,dM2)",1.6,0.004766
+"Free-linear (W8,dM2)",1.7,0.004766
+"Free-linear (W8,dM2)",1.8,0.004786
+"Free-linear (W8,dM2)",1.9,0.004783
+"Free-linear (W8,dM2)",2.0,0.004798
+"Free-linear (W8,dM2)",2.1,0.004802
+"Free-linear (W8,dM2)",2.2,0.004757
+"Free-linear (W8,dM2)",2.3,0.004666
+"Free-linear (W8,dM2)",2.5,0.004459
+"Free-linear (W8,dM2)",2.6,0.004337
+"Free-linear (W8,dM2)",2.8,0.004072
+"Free-linear (W8,dM2)",2.9,0.003966
+"Free-linear (W8,dM2)",3.0,0.003884
+"Free-linear (W8,dM2)",3.1,0.003821
+"Free-linear (W8,dM2)",3.4,0.00367
+"Free-linear (W8,dM2)",3.5,0.003606
+"Free-linear (W8,dM2)",3.7,0.003447
+"Free-linear (W8,dM2)",3.9,0.003283
+"Free-linear (W8,dM2)",4.1,0.00315
+"Free-linear (W8,dM2)",5.1,0.002528
+"Free-linear (W8,dM2)",5.3,0.002406
+"Free-linear (W8,dM2)",5.5,0.002306
+"Free-linear (W8,dM2)",5.7,0.002236
+"Free-linear (W8,dM2)",5.9,0.002186
+"Free-linear (W8,dM2)",6.2,0.002134
+"Free-linear (W8,dM2)",6.6,0.002063
+"Free-linear (W8,dM2)",7.0,0.001974
+"Free-linear (W8,dM2)",7.4,0.001877
+"Free-linear (W8,dM2)",7.6,0.001852
+"Free-linear (W8,dM2)",7.9,0.001845
+"Free-linear (W8,dM2)",8.3,0.001835
+"Free-linear (W8,dM2)",8.8,0.001811
+"Free-linear (W8,dM2)",9.1,0.001828
+"Free-linear (W8,dM2)",9.8,0.001899
+"Free-linear (W8,dM2)",10.1,0.001958
+"Free-linear (W8,dM2)",10.6,0.002066
+"Free-linear (W8,dM2)",10.9,0.002105
+"Free-linear (W8,dM2)",11.3,0.002131
+"Free-linear (W8,dM2)",11.9,0.002157
+"Free-linear (W8,dM2)",12.1,0.002184
+"Free-linear (W8,dM2)",12.4,0.002252
+"Free-linear (W8,dM2)",13.1,0.002436
+"Free-linear (W8,dM2)",13.4,0.002492
+"Free-linear (W8,dM2)",13.8,0.002542
+"Free-linear (W8,dM2)",14.6,0.002622
+"Free-linear (W8,dM2)",15.2,0.00272
+"Free-linear (W8,dM2)",16.1,0.002866
+"Free-linear (W8,dM2)",17.7,0.003083
+"Free-linear (W8,dM2)",19.0,0.003231
+"Free-linear (W8,dM2)",19.8,0.003344
+"Free-linear (W8,dM2)",20.0,0.003364
+Banchi-RNN,0.0,-0.0
+Banchi-RNN,0.1,0.004463
+Banchi-RNN,0.2,0.004162
+Banchi-RNN,0.3,0.004388
+Banchi-RNN,0.4,0.004679
+Banchi-RNN,0.5,0.005015
+Banchi-RNN,0.6,0.005531
+Banchi-RNN,0.7,0.005974
+Banchi-RNN,0.8,0.006269
+Banchi-RNN,0.9,0.00651
+Banchi-RNN,1.0,0.006659
+Banchi-RNN,1.1,0.006736
+Banchi-RNN,1.2,0.006872
+Banchi-RNN,1.4,0.007294
+Banchi-RNN,1.5,0.007398
+Banchi-RNN,1.6,0.00745
+Banchi-RNN,1.9,0.007524
+Banchi-RNN,2.0,0.007512
+Banchi-RNN,2.1,0.00745
+Banchi-RNN,2.2,0.007356
+Banchi-RNN,2.3,0.00725
+Banchi-RNN,2.4,0.007117
+Banchi-RNN,2.8,0.006499
+Banchi-RNN,2.9,0.006371
+Banchi-RNN,3.0,0.006323
+Banchi-RNN,3.4,0.006331
+Banchi-RNN,3.5,0.00635
+Banchi-RNN,3.6,0.006353
+Banchi-RNN,3.7,0.006322
+Banchi-RNN,3.8,0.006275
+Banchi-RNN,3.9,0.006259
+Banchi-RNN,4.0,0.006286
+Banchi-RNN,4.2,0.006358
+Banchi-RNN,4.3,0.006362
+Banchi-RNN,4.4,0.006317
+Banchi-RNN,4.5,0.006217
+Banchi-RNN,4.7,0.005944
+Banchi-RNN,4.9,0.005672
+Banchi-RNN,5.1,0.005445
+Banchi-RNN,5.2,0.005365
+Banchi-RNN,5.3,0.005322
+Banchi-RNN,5.4,0.005305
+Banchi-RNN,5.6,0.005321
+Banchi-RNN,5.7,0.005329
+Banchi-RNN,5.8,0.005322
+Banchi-RNN,6.0,0.005287
+Banchi-RNN,6.4,0.005279
+Banchi-RNN,6.5,0.005261
+Banchi-RNN,6.7,0.005184
+Banchi-RNN,6.9,0.005118
+Banchi-RNN,7.2,0.005035
+Banchi-RNN,7.5,0.004921
+Banchi-RNN,7.7,0.004897
+Banchi-RNN,8.0,0.004882
+Banchi-RNN,8.2,0.00485
+Banchi-RNN,8.3,0.004855
+Banchi-RNN,8.5,0.004921
+Banchi-RNN,9.2,0.005206
+Banchi-RNN,9.3,0.005228
+Banchi-RNN,9.4,0.005241
+Banchi-RNN,9.6,0.005231
+Banchi-RNN,9.8,0.005218
+Banchi-RNN,9.9,0.00523
+Banchi-RNN,10.1,0.005283
+Banchi-RNN,10.5,0.00541
+Banchi-RNN,10.8,0.005529
+Banchi-RNN,11.0,0.00558
+Banchi-RNN,11.8,0.005755
+Banchi-RNN,12.0,0.005831
+Banchi-RNN,12.4,0.00603
+Banchi-RNN,12.6,0.006084
+Banchi-RNN,13.1,0.006177
+Banchi-RNN,13.3,0.006247
+Banchi-RNN,13.6,0.006371
+Banchi-RNN,13.8,0.006428
+Banchi-RNN,14.3,0.006529
+Banchi-RNN,14.5,0.006603
+Banchi-RNN,15.0,0.006809
+Banchi-RNN,15.2,0.006866
+Banchi-RNN,15.5,0.006919
+Banchi-RNN,15.9,0.006966
+Banchi-RNN,16.2,0.007002
+Banchi-RNN,16.4,0.007053
+Banchi-RNN,16.9,0.007229
+Banchi-RNN,17.1,0.007269
+Banchi-RNN,17.7,0.007351
+Banchi-RNN,18.1,0.007448
+Banchi-RNN,18.3,0.007472
+Banchi-RNN,19.0,0.007508
+Banchi-RNN,19.7,0.007604
+Banchi-RNN,20.0,0.007629
+GRU-AR,0.0,-0.0
+GRU-AR,0.1,0.00455
+GRU-AR,0.2,0.00427
+GRU-AR,0.3,0.004677
+GRU-AR,0.4,0.004733
+GRU-AR,0.5,0.004483
+GRU-AR,0.6,0.004418
+GRU-AR,0.7,0.004611
+GRU-AR,0.8,0.004911
+GRU-AR,0.9,0.00519
+GRU-AR,1.0,0.005361
+GRU-AR,1.1,0.005403
+GRU-AR,1.2,0.005384
+GRU-AR,1.3,0.005413
+GRU-AR,1.4,0.005535
+GRU-AR,1.5,0.005695
+GRU-AR,1.6,0.005801
+GRU-AR,1.7,0.005822
+GRU-AR,1.9,0.005716
+GRU-AR,2.0,0.00571
+GRU-AR,2.2,0.005736
+GRU-AR,2.4,0.005685
+GRU-AR,2.5,0.005644
+GRU-AR,2.8,0.005429
+GRU-AR,2.9,0.005439
+GRU-AR,3.1,0.005539
+GRU-AR,3.2,0.00556
+GRU-AR,3.3,0.005544
+GRU-AR,3.4,0.005502
+GRU-AR,3.7,0.005347
+GRU-AR,3.8,0.005307
+GRU-AR,3.9,0.005284
+GRU-AR,4.2,0.00526
+GRU-AR,4.3,0.005231
+GRU-AR,4.7,0.005053
+GRU-AR,4.8,0.004998
+GRU-AR,4.9,0.004916
+GRU-AR,5.0,0.004808
+GRU-AR,5.3,0.004455
+GRU-AR,5.4,0.004363
+GRU-AR,5.5,0.004291
+GRU-AR,5.6,0.004239
+GRU-AR,5.7,0.004207
+GRU-AR,5.9,0.004191
+GRU-AR,6.5,0.004179
+GRU-AR,6.6,0.004158
+GRU-AR,6.7,0.004122
+GRU-AR,6.8,0.004074
+GRU-AR,6.9,0.004012
+GRU-AR,7.1,0.003857
+GRU-AR,7.3,0.003701
+GRU-AR,7.4,0.003643
+GRU-AR,7.5,0.003601
+GRU-AR,7.6,0.003572
+GRU-AR,7.8,0.003543
+GRU-AR,8.4,0.003486
+GRU-AR,8.6,0.003496
+GRU-AR,9.2,0.003571
+GRU-AR,9.4,0.003546
+GRU-AR,9.7,0.003501
+GRU-AR,9.9,0.003497
+GRU-AR,10.1,0.00352
+GRU-AR,10.3,0.003558
+GRU-AR,11.0,0.003719
+GRU-AR,11.2,0.00374
+GRU-AR,11.8,0.003755
+GRU-AR,12.4,0.003854
+GRU-AR,12.9,0.003975
+GRU-AR,13.3,0.004071
+GRU-AR,13.5,0.004094
+GRU-AR,13.8,0.004092
+GRU-AR,14.1,0.004069
+GRU-AR,14.5,0.004024
+GRU-AR,14.7,0.004032
+GRU-AR,14.9,0.00407
+GRU-AR,15.2,0.004145
+GRU-AR,15.4,0.004172
+GRU-AR,15.6,0.004174
+GRU-AR,15.9,0.004164
+GRU-AR,16.1,0.004178
+GRU-AR,16.5,0.004224
+GRU-AR,16.7,0.004222
+GRU-AR,17.6,0.004168
+GRU-AR,18.0,0.004166
+GRU-AR,18.7,0.004197
+GRU-AR,19.3,0.004169
+GRU-AR,19.8,0.004205
+GRU-AR,20.0,0.004194
+"CPTP-ME (W8,dM2)",0.0,-0.0
+"CPTP-ME (W8,dM2)",0.1,0.002952
+"CPTP-ME (W8,dM2)",0.2,0.003753
+"CPTP-ME (W8,dM2)",0.3,0.003652
+"CPTP-ME (W8,dM2)",0.4,0.003406
+"CPTP-ME (W8,dM2)",0.5,0.003882
+"CPTP-ME (W8,dM2)",0.6,0.004688
+"CPTP-ME (W8,dM2)",0.7,0.005058
+"CPTP-ME (W8,dM2)",0.8,0.005797
+"CPTP-ME (W8,dM2)",0.9,0.004874
+"CPTP-ME (W8,dM2)",1.0,0.004865
+"CPTP-ME (W8,dM2)",1.1,0.004763
+"CPTP-ME (W8,dM2)",1.2,0.004887
+"CPTP-ME (W8,dM2)",1.3,0.004825
+"CPTP-ME (W8,dM2)",1.4,0.004829
+"CPTP-ME (W8,dM2)",1.5,0.004864
+"CPTP-ME (W8,dM2)",1.6,0.004781
+"CPTP-ME (W8,dM2)",1.7,0.004613
+"CPTP-ME (W8,dM2)",1.9,0.004508
+"CPTP-ME (W8,dM2)",2.0,0.004514
+"CPTP-ME (W8,dM2)",2.1,0.004504
+"CPTP-ME (W8,dM2)",2.2,0.004455
+"CPTP-ME (W8,dM2)",2.3,0.004347
+"CPTP-ME (W8,dM2)",2.8,0.003689
+"CPTP-ME (W8,dM2)",2.9,0.003584
+"CPTP-ME (W8,dM2)",3.0,0.003525
+"CPTP-ME (W8,dM2)",3.1,0.003508
+"CPTP-ME (W8,dM2)",3.4,0.003505
+"CPTP-ME (W8,dM2)",3.5,0.003491
+"CPTP-ME (W8,dM2)",3.6,0.003463
+"CPTP-ME (W8,dM2)",3.8,0.003371
+"CPTP-ME (W8,dM2)",4.0,0.003244
+"CPTP-ME (W8,dM2)",4.2,0.003116
+"CPTP-ME (W8,dM2)",5.3,0.002522
+"CPTP-ME (W8,dM2)",5.6,0.00235
+"CPTP-ME (W8,dM2)",5.8,0.00226
+"CPTP-ME (W8,dM2)",5.9,0.002228
+"CPTP-ME (W8,dM2)",6.1,0.002201
+"CPTP-ME (W8,dM2)",6.3,0.002207
+"CPTP-ME (W8,dM2)",6.8,0.002258
+"CPTP-ME (W8,dM2)",7.6,0.002274
+"CPTP-ME (W8,dM2)",8.7,0.002332
+"CPTP-ME (W8,dM2)",9.0,0.00239
+"CPTP-ME (W8,dM2)",9.7,0.002541
+"CPTP-ME (W8,dM2)",10.4,0.002641
+"CPTP-ME (W8,dM2)",10.7,0.00272
+"CPTP-ME (W8,dM2)",11.0,0.0028
+"CPTP-ME (W8,dM2)",11.3,0.002858
+"CPTP-ME (W8,dM2)",13.0,0.003107
+"CPTP-ME (W8,dM2)",13.4,0.003191
+"CPTP-ME (W8,dM2)",13.9,0.0033
+"CPTP-ME (W8,dM2)",14.2,0.003343
+"CPTP-ME (W8,dM2)",15.2,0.003453
+"CPTP-ME (W8,dM2)",16.0,0.003562
+"CPTP-ME (W8,dM2)",17.4,0.003739
+"CPTP-ME (W8,dM2)",18.6,0.003853
+"CPTP-ME (W8,dM2)",19.3,0.00392
+"CPTP-ME (W8,dM2)",20.0,0.003998

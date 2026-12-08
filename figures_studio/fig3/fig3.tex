@@ -1,0 +1,27 @@
+\documentclass[border=6pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+\definecolor{oiBlue}{HTML}{0072B2}
+\definecolor{oiGreen}{HTML}{009E73}
+\definecolor{oiVerm}{HTML}{D55E00}
+\definecolor{oiSlate}{HTML}{334155}
+\begin{document}
+\begin{tikzpicture}[scale=1.45, >=Latex, font=\normalsize]
+\draw[color=oiSlate!70, line width=0.9pt] (0,0) circle (1.42);
+\draw[color=oiSlate!45, dashed, line width=0.75pt, domain=0:180, samples=48] plot ({1.42*cos(\x)}, {0.40*sin(\x)});
+\draw[color=oiSlate!60, line width=0.75pt, domain=180:360, samples=48] plot ({1.42*cos(\x)}, {0.40*sin(\x)});
+
+\draw[-{Latex[length=2.2mm]}, color=oiSlate, line width=0.85pt] (-1.75,0) -- (1.88,0) node[right=2pt] {$r_x$};
+\draw[-{Latex[length=2.2mm]}, color=oiSlate, line width=0.85pt] (0,-1.68) -- (0,1.82) node[above=2pt] {$r_z$};
+\draw[-{Latex[length=2.2mm]}, color=oiSlate!85, line width=0.85pt] (-0.98,-0.74) -- (1.05,0.82) node[above right=1pt] {$r_y$};
+
+\filldraw[oiGreen] (0,1.42) circle (2.2pt) node[above left=2pt] {$\rho_z^+$};
+\filldraw[oiGreen] (0,-1.42) circle (2.2pt) node[below left=2pt] {$\rho_z^-$};
+\filldraw[oiGreen] (1.42,0) circle (2.2pt) node[below right=2pt] {$\rho_x^+$};
+\filldraw[oiGreen] (0.72,0.56) circle (2.2pt) node[above left=2pt] {$\rho_y^+$};
+\filldraw[oiVerm] (-0.52,0.26) circle (2.4pt) node[above left=2pt, text=oiVerm] {Unseen $\rho$};
+\end{tikzpicture}
+\end{document}
