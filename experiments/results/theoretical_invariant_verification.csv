@@ -1,0 +1,11 @@
+check,trials,min_norm_choi_eig,max_tp_error,mean_doeblin_c,min_doeblin_c,violations
+Theorem1_Prop5_W1_dM1,15,4.567e-05,1.635e-14,0.944839,0.755561,0
+Theorem1_Prop5_W1_dM2,15,0.1305,1.241e-14,0.996091,0.98889,0
+Theorem1_Prop5_W2_dM1,15,0.0004089,1.084e-14,0.902288,0.67493,0
+Theorem1_Prop5_W2_dM2,15,0.1349,5.731e-15,0.996597,0.992276,0
+Theorem1_Prop5_W4_dM1,15,0.0005577,3.301e-15,0.905096,0.779787,0
+Theorem1_Prop5_W4_dM2,15,0.1301,2.906e-15,0.994845,0.979476,0
+Theorem1_Prop5_W8_dM1,15,0.0006518,2.372e-15,0.895435,0.766057,0
+Theorem1_Prop5_W8_dM2,15,0.1251,2.204e-15,0.99309,0.982194,0
+Proposition3_NonCPDivisible_Revival,100,0.0,0.0,0.5,0.5,0
+Theorem4_Tomography_Transfer_500States,500,0.0,0.0,0.508824,0.871771,0

@@ -1,8 +1,8 @@
-# Parameter-Amortized Completely Positive Memory Maps for Non-Markovian Open Quantum Dynamics
+# Parameter-Amortized Completely Positive Memory Models for Open Quantum Evolution
 
 **Public Reproducibility Code, Benchmark Data, and Publication Figure Artifact (`v1.0.0`)**
 
-Reproducibility data CSVs and publication-grade V2 vector figures for parameter-amortized CPTP memory-map dynamics.
+Reproducibility scripts, CPU invariant verification, and Q1 figure pipelines for parameter-amortized CPTP memory models.
 
 ## Repository Structure
 
