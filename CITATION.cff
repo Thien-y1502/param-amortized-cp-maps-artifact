@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this artifact, please cite the accompanying manuscript and repository."
-title: "Parameter-Amortized Completely Positive Memory Models for Open Quantum Evolution — Reproducibility & Figure Artifact"
+title: "Parameter-Amortized Quantum Dynamical Maps — Reproducibility & Figure Artifact"
 version: "1.0.0"
 date-released: "2026-12-09"
 license: MIT

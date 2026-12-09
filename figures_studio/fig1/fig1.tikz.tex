@@ -18,12 +18,12 @@
   arr/.style={-{Latex[length=2.3mm]}, line width=0.95pt, color=oiSlate}
 ]
 % Row 1: Microscopic System-Bath Origin
-\node[hdr] at (-0.6, 6.05) {(a) Microscopic System--Bath Origin};
-\node[bx=oiBlue, minimum width=26mm] (prep0) at (0.8, 3.70) {$\rho_0 \otimes \rho_B^\beta$};
-\node[bx=oiOrange, minimum width=44mm] (ham) at (4.7, 5.10) {$H_{\mathrm{tot}} = H_S(\epsilon,\Delta) + H_B + H_{SB}$\\$J(\omega;\lambda,\gamma),\; \beta$};
-\node[bx=oiGreen, minimum width=44mm] (unit) at (4.7, 3.70) {$U_{\boldsymbol{\theta}}(t)(\cdot)U_{\boldsymbol{\theta}}^{\dagger}(t)$};
-\node[bx=oiGreen, minimum width=18mm] (trb) at (8.5, 3.70) {$\operatorname{Tr}_B$};
-\node[bx=oiBlue, minimum width=36mm] (lam) at (11.9, 3.70) {$\Lambda_t^{\boldsymbol{\theta}}(\rho_0) = \rho_S(t)$};
+\node[hdr] at (-0.6, 6.45) {(a) Microscopic System--Bath Origin};
+\node[bx=oiBlue, minimum width=26mm] (prep0) at (0.8, 3.80) {$\rho_0 \otimes \rho_B^\beta$};
+\node[bx=oiOrange, minimum width=44mm] (ham) at (4.9, 5.55) {$H_{\mathrm{tot}} = H_S(\epsilon,\Delta) + H_B + H_{SB}$\\$J(\omega;\lambda,\gamma),\; \beta$};
+\node[bx=oiGreen, minimum width=44mm] (unit) at (4.9, 3.80) {$U_{\boldsymbol{\theta}}(t)(\cdot)U_{\boldsymbol{\theta}}^{\dagger}(t)$};
+\node[bx=oiGreen, minimum width=18mm] (trb) at (8.9, 3.80) {$\operatorname{Tr}_B$};
+\node[bx=oiBlue, minimum width=36mm] (lam) at (12.4, 3.80) {$\Lambda_t^{\boldsymbol{\theta}}(\rho_0) = \rho_S(t)$};
 \draw[arr] (prep0.east) -- (unit.west);
 \draw[arr] (unit.east) -- (trb.west);
 \draw[arr] (trb.east) -- (lam.west);
@@ -32,25 +32,25 @@
 % Row 2: Hypernetwork Kraus Amortization
 \node[hdr] at (-0.6, 2.35) {(b) Hypernetwork Kraus Amortization};
 \node[bx=oiPurple, minimum width=24mm] (theta) at (0.7, 1.35) {Bath params\\$\boldsymbol{\theta}$};
-\node[bx=oiBlue, minimum width=42mm] (hnet) at (4.6, 1.35) {Conditional Network\\Amortized generator};
-\node[bx=oiOrange, minimum width=58mm] (kgen) at (10.6, 1.35) {Auxiliary state $\tau_{\boldsymbol{\theta}}$, weights $\{w_k(\boldsymbol{\theta})\}$,\\Kraus operators $\{K_{k,r}^{\boldsymbol{\theta}}\}$};
+\node[bx=oiBlue, minimum width=42mm] (hnet) at (4.7, 1.35) {Conditional Network\\Amortized generator};
+\node[bx=oiOrange, minimum width=58mm] (kgen) at (11.3, 1.35) {Auxiliary state $\tau_{\boldsymbol{\theta}}$, weights $\{w_k(\boldsymbol{\theta})\}$,\\Kraus operators $\{K_{k,r}^{\boldsymbol{\theta}}\}$};
 \draw[arr] (theta.east) -- (hnet.west);
 \draw[arr] (hnet.east) -- (kgen.west);
 
 % Row 3: Causal Density Propagation
-\node[hdr] at (-0.6, 0.15) {(c) Causal Density-Operator Propagation};
-\node[bx=oiGreen, minimum width=28mm] (sig0) at (0.8, -1.95) {Init joint state\\$\sigma_0 = \rho_0 \otimes \tau_{\boldsymbol{\theta}}$};
-\node[bx=oiBlue, minimum width=36mm] (hist) at (4.7, -1.95) {Joint-state history\\$\sigma_t, \ldots, \sigma_{t-m_t}$};
-\node[bx=oiGreen, minimum width=40mm] (upd) at (9.1, -1.95) {CPTP history update\\$\sum_k \bar{w}_{t,k}\Phi_k(\sigma_{t-k})$};
-\node[bx=oiBlue, minimum width=26mm] (trm) at (12.9, -1.95) {Partial trace\\$\widehat{\rho}_{t+1} = \operatorname{Tr}_M \sigma_{t+1}$};
+\node[hdr] at (-0.6, 0.10) {(c) Causal Density-Operator Propagation};
+\node[bx=oiGreen, minimum width=26mm] (sig0) at (0.8, -2.15) {Init joint state\\$\sigma_0 = \rho_0 \otimes \tau_{\boldsymbol{\theta}}$};
+\node[bx=oiBlue, minimum width=35mm] (hist) at (4.6, -2.15) {Joint-state history\\$\sigma_t, \ldots, \sigma_{t-m_t}$};
+\node[bx=oiGreen, minimum width=38mm] (upd) at (9.0, -2.15) {CPTP history update\\$\sum_k \bar{w}_{t,k}\Phi_k(\sigma_{t-k})$};
+\node[bx=oiBlue, minimum width=28mm] (trm) at (12.8, -2.15) {Partial trace\\$\widehat{\rho}_{t+1} = \operatorname{Tr}_M \sigma_{t+1}$};
 
 \draw[arr] (sig0.east) -- (hist.west);
 \draw[arr] (hist.east) -- (upd.west);
 \draw[arr] (upd.east) -- (trm.west);
 
 % Orthogonal dashed parameter feeds & causal return loop
-\draw[arr, dashed, color=oiOrange!85!black] ([xshift=-15mm]kgen.south) -- (upd.north);
-\draw[arr, dashed, color=oiPurple!85!black] ([xshift=-25mm]kgen.south) |- (sig0.north |- 0,-0.52) -| (sig0.north);
+\draw[arr, dashed, color=oiOrange!85!black] ([xshift=-23mm]kgen.south) -- (upd.north) node[pos=0.62, right=2pt, font=\small, text=oiOrange!85!black] {$\{w_k, K_{k,r}^{\boldsymbol{\theta}}\}$};
+\draw[arr, dashed, color=oiPurple!85!black] ([xshift=-28mm]kgen.south) |- (sig0.north |- 0, -0.58) -- (sig0.north) node[midway, left=2pt, font=\small, text=oiPurple!85!black] {$\tau_{\boldsymbol{\theta}}$};
 \draw[arr, dashed, color=oiGreen!75!black] (upd.south) -- ++(0,-0.65) -| (hist.south) node[pos=0.25, below=2pt, font=\small, text=black] {Causal joint-state recursion};
 \end{tikzpicture}
 \end{document}

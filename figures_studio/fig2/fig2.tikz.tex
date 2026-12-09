@@ -10,7 +10,7 @@
 \begin{document}
 \begin{tikzpicture}[x=1.25cm, y=1.35cm, >=Latex, font=\normalsize]
 \draw[-{Latex[length=2.3mm]}, line width=0.95pt, color=oiSlate] (0,0) -- (6.6,0) node[right=2pt] {Step $t$};
-\draw[-{Latex[length=2.3mm]}, line width=0.95pt, color=oiSlate] (0,0) -- (0,2.25) node[above=2pt] {$D_{\mathrm{tr}}$};
+\draw[-{Latex[length=2.3mm]}, line width=0.95pt, color=oiSlate] (0,0) -- (0,2.85) node[above=2pt] {$D_{\mathrm{tr}}$};
 
 \draw[dashed, color=oiSlate!55, line width=0.8pt] (0,1.65) -- (6.0,1.65);
 \draw[dashed, color=oiSlate!55, line width=0.8pt] (0,0.825) -- (5.7,0.825);
@@ -26,7 +26,8 @@
 \node[anchor=east] at (-0.12, 1.65) {$D_0$};
 \node[anchor=east] at (-0.12, 0.825) {$D_0/2$};
 
-\node[draw=oiGreen!70!black, fill=oiGreen!6, rounded corners=2pt, line width=0.75pt, inner sep=4pt, anchor=west, align=left, font=\small]
-at (3.35, 1.25) {$\Lambda_1 = \mathcal{N}$ (full depolarization)\\$\Lambda_2 = \tfrac{1}{2}\mathcal{N} + \tfrac{1}{2}\mathrm{id}$ (revival)};
+\node[draw=oiGreen!70!black, fill=oiGreen!6, rounded corners=2pt, line width=0.75pt, inner sep=4pt, anchor=east, align=left, font=\small]
+(revbox) at (5.30, 2.32) {$\Lambda_1 = \mathcal{N}$ (full depolarization)\\$\Lambda_2 = \tfrac{1}{2}\mathcal{N} + \tfrac{1}{2}\mathrm{id}$ (revival)};
+\draw[-{Latex[length=1.9mm]}, color=oiGreen!80!black, line width=0.8pt] (revbox.east) -| (5.7, 0.94);
 \end{tikzpicture}
 \end{document}

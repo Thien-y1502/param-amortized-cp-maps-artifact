@@ -1,8 +1,8 @@
-# Parameter-Amortized Completely Positive Memory Models for Open Quantum Evolution
+# Parameter-Amortized Quantum Dynamical Maps
 
 **Public Reproducibility Code, Benchmark Data, and Publication Figure Artifact (`v1.0.0`)**
 
-Reproducibility scripts, CPU invariant verification, and Q1 figure pipelines for parameter-amortized CPTP memory models.
+Reproducibility code, HEOM/CPTP benchmark datasets, and vector figures for parameter-amortized CP maps.
 
 ## Repository Structure
 

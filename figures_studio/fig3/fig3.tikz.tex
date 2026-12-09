@@ -16,12 +16,14 @@
 
 \draw[-{Latex[length=2.2mm]}, color=oiSlate, line width=0.85pt] (-1.75,0) -- (1.88,0) node[right=2pt] {$r_x$};
 \draw[-{Latex[length=2.2mm]}, color=oiSlate, line width=0.85pt] (0,-1.68) -- (0,1.82) node[above=2pt] {$r_z$};
-\draw[-{Latex[length=2.2mm]}, color=oiSlate!85, line width=0.85pt] (-0.98,-0.74) -- (1.05,0.82) node[above right=1pt] {$r_y$};
+\draw[-{Latex[length=2.2mm]}, color=oiSlate!85, line width=0.85pt] (-1.22,-0.92) -- (1.42,1.08) node[above right=1pt] {$r_y$};
 
 \filldraw[oiGreen] (0,1.42) circle (2.2pt) node[above left=2pt] {$\rho_z^+$};
 \filldraw[oiGreen] (0,-1.42) circle (2.2pt) node[below left=2pt] {$\rho_z^-$};
 \filldraw[oiGreen] (1.42,0) circle (2.2pt) node[below right=2pt] {$\rho_x^+$};
 \filldraw[oiGreen] (0.72,0.56) circle (2.2pt) node[above left=2pt] {$\rho_y^+$};
-\filldraw[oiVerm] (-0.52,0.26) circle (2.4pt) node[above left=2pt, text=oiVerm] {Unseen $\rho$};
+\filldraw[oiVerm] (-0.52,0.26) circle (2.4pt);
+\node[text=oiVerm, anchor=east] (unseen) at (-1.58, 0.82) {Unseen $\rho$};
+\draw[-{Latex[length=1.9mm]}, color=oiVerm, line width=0.85pt] (unseen.east) -- (-0.60, 0.30);
 \end{tikzpicture}
 \end{document}
