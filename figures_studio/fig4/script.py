@@ -6,7 +6,7 @@ import numpy as np
 import pandas as pd
 
 sys.path.insert(0, r"<LOCAL_WORKSPACE_REDACTED>")
-from q1_figure_kit import OI, apply_style, export_figure, ortho_callout, style_axes
+from q1_figure_kit import OI, apply_style, export_figure, ortho_callout, place_top_legend, style_axes
 
 DATA_DIR = pathlib.Path(r"<LOCAL_WORKSPACE_REDACTED>")
 OUT_DIR = pathlib.Path(__file__).resolve().parent
@@ -37,7 +37,7 @@ ax.set_xlim(0.0, 20.0)
 ax.set_ylim(0.0, 0.0128)
 ax.set_xlabel(r"Time $t\Delta$")
 ax.set_ylabel(r"Trace distance $D_{\mathrm{tr}}(\widehat{\rho}_t, \rho_t)$")
-ax.legend(frameon=False, loc="upper left", fontsize=8.6, ncol=2)
 style_axes(ax, grid="major")
 fig.tight_layout()
+place_top_legend(fig, ncol=3, y=0.93, top_margin=0.84)
 export_figure(fig, OUT_DIR, "fig4", overleaf_pdf=OVERLEAF_PDF, source_csvs=[DATA_DIR / "fig_error_time_means.csv", DATA_DIR / "fig_error_time_iqr.csv"], preset="springer_snjnl", dpi=600)
